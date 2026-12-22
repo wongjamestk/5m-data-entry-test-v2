@@ -20,19 +20,23 @@ Task
 
 (a) What does the buggy version actually return for [1, 2, 3, 4, 5, 6, 8], and why?
 
-    Answer:
+    Answer: 3, because it counts the odd numbers instead of the even.
 
 (b) Fix the bug. Write the corrected function below.
     (A one-character change is enough, but you must understand why.)
 """
 
 def count_evens(numbers):
-    # your corrected code here
-    pass
+    count = 0
+        for n in numbers:
+            if n % 2 == 0:      # change to 0 instead of 1
+                count = count + 1
+        return count
+For even number modulo operator should return 0 instead of 1    
 
 
 """
 (c) In one sentence, explain in plain English what `n % 2 == 0` checks.
 
-    Answer:
+    Answer: it returns the remainder of the division of n divided by 2
 """
