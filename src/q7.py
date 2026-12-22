@@ -18,11 +18,11 @@ Snippet 1
 
 (a) What does this print? Write the exact value.
 
-    Answer:
+    Answer:17
 
 (b) In one sentence, describe in plain English what this loop computes.
 
-    Answer:
+    Answer:It reads the 'numbers' list, starts from the first to the last and adds up the numbers which are more than 4 then print the total.
 
 ------------------------------------------------------------------
 Snippet 2
@@ -37,6 +37,6 @@ Snippet 2
 (c) Write the two lines this program prints, in order.
 
     Answer:
-    Line 1:
-    Line 2:
+    Line 1: Hello World!
+    Line 2: Hello Ada!
 """
